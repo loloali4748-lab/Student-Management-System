@@ -1,1 +1,1 @@
-# Student-Management-SystemA simple project to manage student information\## Main Features\- Register students\- Update student information
+# Student-Management-SystemA simple project to manage student information\## Main Features\- Register students\- Update student informationThis program adds two numbers
